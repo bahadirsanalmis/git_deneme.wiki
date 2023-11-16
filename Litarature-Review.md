@@ -28,8 +28,20 @@ The design and implementation of configurator systems are multi-stage processes 
 > Incorporating these stages ensures the development of a configurator system that not only meets the bespoke needs of customers but also provides a seamless and user-friendly experience, ultimately leading to higher user satisfaction and engagement.
 
 
+## 3.What is an Online Product Configurator?
+> An online product configurator is a software solution to configure and sell products through a website. Ideally, the product configurator will ask the customer questions relating to their needs and the application for which the product will be used. The answers are analyzed, and a solution is presented. This experience can be vastly improved for customers with realistic 3D visualization and virtual or augmented reality.Comparatively, a great salesperson will quickly understand who the customer is and what they are looking for by asking questions relevant to the customer. An excellent online product configurator should do the same.
+### 3.1.What Makes a Good Online Product Configurator?
+> Ideally, an online product configurator should replace the role of a real-life 	salesperson. First of all, it must understand who the customer is, their specific needs, and guide them towards a suggested product. More about market segmentation here. The product configurator should also give a pleasant user experience considering responsiveness, usability, 	and visualization. In a physical car dealership, a prospective buyer touches and feels different products. How can an online product configurator replace that? Lastly, the product configurator should meet customer’s varying levels of experience, knowledge, and interest. An experienced buyer should be satisfied with details, and a novice buyer should not be intimated by difficult to grasp technical selections.My evaluation consists of several statements, rated towards a scale of "Strongly agree" (=5) to "Strongly disagree" (=1). The topics included are levels of guided selling, overall 	user experience, and whether the configurator can be used to make detailed selections for technically knowledgeable customers.
+### 3.2.Overall User Experience of the Product Configurator
+> No one wants to use a product configurator that is difficult to interact with or hard to understand. Having a user-friendly configurator will highly influence the user's 	satisfaction level when using it. The user experience aspects have been broken down into the following criteria:
+> 1. The configurator responds quickly to user selections.
+> 2. General usability is good. It is clear what the user can or is supposed to do next.
+> 3. The configurator automatically proposes "best choices" to selections, so users don't need to respond to questions that are "irrelevant." Preferably "best choice" is a 	"dynamic result" of needs and/or previous choices.
+> 4. The level of feedback is good, the impact of made selections is clear to the user.Preferably, visual feedback is applied when possible.
+> 5. The configurator does not have dead-ends or getting, and it does not get into a conflict state where the user must restart.
 
-[Work_Plan.xlsx](https://github.com/bahadirsanalmis/git_deneme/files/13377139/Work_Plan.xlsx)
+
+
 
 
 
