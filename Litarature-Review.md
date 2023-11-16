@@ -28,3 +28,10 @@ The design and implementation of configurator systems are multi-stage processes 
 > Incorporating these stages ensures the development of a configurator system that not only meets the bespoke needs of customers but also provides a seamless and user-friendly experience, ultimately leading to higher user satisfaction and engagement.
 
 
+
+[Work_Plan.xlsx](https://github.com/bahadirsanalmis/git_deneme/files/13377139/Work_Plan.xlsx)
+
+
+
+
+
