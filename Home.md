@@ -8,7 +8,7 @@
 * Dr. Öğr. Üyesi Gül TOKDEMİR
 ## CONTENTS
 * 407 Project Work Plan
-* Literature Review[https://github.com/bahadirsanalmis/git_deneme/wiki/Litarature-Review]
+* [Literature Review](https://github.com/bahadirsanalmis/git_deneme/wiki/Litarature-Review)
 * Software Requirement Specification
 * Sofware Design Description
 * 407 Project Report
