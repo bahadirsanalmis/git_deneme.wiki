@@ -1,12 +1,33 @@
+## Contents
+> 0. Summary 
+> 1. Introduction
+> 2. Main Finding
+>      * 2.1 Difficulties in accurately identifying and documenting customer preferences
+>      * 2.2 The Important Stages in the Creation of Configurator Systems and Their Usability
+> 3. What is an Online Product Configurator?
+>      * 3.1. What Makes a Good Online Product Configurator?
+>      * 3.2. Overall User Experience of the Product Configurator
+> 4. System Design and Architecture
+>      * 4.1. Architectural Design of Configurator Systems
+>      * 4.2. User Interface (UI) and User Experience (UX) Design Principles
+>      * 4.3. Database Design and Data Management Strategies
+> 5. Business Implications
+>      * 5.1. Configurator Systems in B2B and B2C Contexts
+>      * 5.2. Impact on Sales, Marketing, and Customer Relations
+> 6. Challenges and Considerations
+>      * 6.1 Challenges in Accurate Preference Capture and Processing
+>      * 6.2 Security, Privacy, and Ethical Considerations
+>      * 6.3 Scalability and Maintenance of Configurator Systems
+
 ## Summary 
 > The literature review highlights the role of configurator systems in guiding users through customization processes in both B2B and B2C contexts. It discusses the advantages of configurators in reducing costs, improving efficiency, and enhancing customer experiences. The review is divided into two main findings: the challenges in identifying customer preferences and the stages in creating user-friendly configurator systems. It also covers the design and architecture of configurator systems, user interaction and engagement, business implications, and challenges such as preference capture, security, privacy, scalability, and maintenance. The review provides a holistic view of configurator systems and their impact on various aspects of businesses.
-## 1.Introduction
+## 1. Introduction
 > * Configurators, also known as choice boards, design systems, toolkits, or co-design platforms, are responsible for guiding the user[who?] through the configuration[clarification needed] process. Different variations are represented, visualized, assessed and priced which starts a learning-by-doing process for the user. While the term “configurator” or “configuration system” is quoted rather often in literature,[citation needed] it is used for the most part in a technical sense, addressing a software tool. The success of such an interaction system is, however, not only defined by its technological capabilities, but also by its integration in the whole sale environment, its ability to allow for learning by doing, to provide experience and process satisfaction, and its integration into the brand concept. (Franke & Piller (2003))
 > * Configurators can be found in various forms and different industries (Felfernig et al. (2014)). They are employed in B2B (business to business), as well as B2C (business to consumer) markets and are operated either by trained staff or customers themselves. Whereas B2B configurators are primarily used to support sales and lift production efficiency, B2C configurators are often employed as design tools that allow customers to "co-design" their own products.
 > * Advantages for B2B: Lower distribution costs, faster response to customer enquiries, reduced capital commitment and less overproduction, elimination of errors throughout the ordering and production process, quality improvements in customer service, worldwide access to up-to-date product information and reduction of product numbers. Advantages for B2C: Differentiation through individuality, reduced capital commitment and less overproduction, better knowledge of customers' needs, higher customer loyalty and shopping as an experience.
 > * Configurators can be used to automate the process of product customisation according to customers' preferences, expanding the range of standard products while at the same time increasing efficiency in production and inventory management. Furthermore, by analysing customer data, these systems enable an understanding of the most demanded features and more targeted product development, which can contribute to further personalisation of mass production approaches.
 
-## 2.Main Finding
+## 2. Main Finding
 > The results of the literature review are divided into two main categories related to configurator systems to be created to efficiently process customer requests. The difficulties in correctly identifying and documenting customer preferences are addressed in the first part. This includes factors such as the diversity of customer requirements, the flexibility of the system and the understandability of the user interface.
 > The important stages in the creation of configurator systems and their usability are discussed in detail in the second chapter. Innovative methods for system architecture, data modelling and user experience are particularly emphasised. These include techniques for maximising user happiness, increasing productivity, and facilitating product configuration for the user's unique needs. These studies provide a comprehensive understanding of the latest developments in crowd data processing as well as the fundamental ideas behind configurator systems. 
 ####  2.1 Difficulties in accurately identifying and documenting customer preferences
@@ -15,7 +36,7 @@
 > * How to integrate the enormous volumes of consumer data that marketers gather from all channels and touchpoints is their largest problem. Effective use of this data is frequently made difficult or impossible by its tendency to wind up in silos.
 > * Consumer preferences are the factors that influence their purchase decisions, such as expectations, likes, dislikes, and inclinations. Finding out what the tastes of your customers are is crucial for customizing products and services.
 > * In the context of e-commerce, product managers might benefit from using several criterion techniques to better understand consumer preferences. Because of its importance in 	marketing choices, consumer preference analysis plays a significant part in e-commerce platforms by explaining the features of a product that influence a buyer's decision to buy.
-####  2.2 The important stages in the creation of configurator systems and their usability
+####  2.2 The Important Stages in the Creation of Configurator Systems and Their Usability
 > The design and implementation of configurator systems are multi-stage processes that require meticulous planning, execution, and refinement to ensure that they are not only 	functional but also user-friendly. This literature review segment examines the critical stages in the lifecycle of configurator systems, from conceptualization to deployment and ongoing optimization, with a particular focus on usability.
 > * Conceptualization and Feasibility Analysis: This initial phase is pivotal as it involves identifying the specific needs and preferences of the customer base. A comprehensive 	feasibility study is conducted to align the configurator's capabilities with the company's strategic objectives and technological resources.
 > * System Architecture Design: In this stage, system architects draft a robust framework that can handle complex configurations. They must ensure that the system is scalable and 	flexible while maintaining high performance during peak usage.
@@ -25,11 +46,11 @@
 > * Deployment and User Training: Once the system has been thoroughly tested, it is deployed. Training materials and sessions are provided to ensure users can navigate the new system effectively.
 > * Maintenance and Continuous Improvement: Post-deployment, the system enters a phase of ongoing maintenance. User feedback is collected and analyzed to make continuous improvements, ensuring the configurator remains up-to-date with evolving customer needs and technological advancements.
 > Incorporating these stages ensures the development of a configurator system that not only meets the bespoke needs of customers but also provides a seamless and user-friendly experience, ultimately leading to higher user satisfaction and engagement.
-## 3.What is an Online Product Configurator?
+## 3. What is an Online Product Configurator?
 > An online product configurator is a software solution to configure and sell products through a website. Ideally, the product configurator will ask the customer questions relating to their needs and the application for which the product will be used. The answers are analyzed, and a solution is presented. This experience can be vastly improved for customers with realistic 3D visualization and virtual or augmented reality.Comparatively, a great salesperson will quickly understand who the customer is and what they are looking for by asking questions relevant to the customer. An excellent online product configurator should do the same.
-#### 3.1.What Makes a Good Online Product Configurator?
+#### 3.1. What Makes a Good Online Product Configurator?
 > Ideally, an online product configurator should replace the role of a real-life 	salesperson. First of all, it must understand who the customer is, their specific needs, and guide them towards a suggested product. More about market segmentation here. The product configurator should also give a pleasant user experience considering responsiveness, usability, 	and visualization. In a physical car dealership, a prospective buyer touches and feels different products. How can an online product configurator replace that? Lastly, the product configurator should meet customer’s varying levels of experience, knowledge, and interest. An experienced buyer should be satisfied with details, and a novice buyer should not be intimated by difficult to grasp technical selections.My evaluation consists of several statements, rated towards a scale of "Strongly agree" (=5) to "Strongly disagree" (=1). The topics included are levels of guided selling, overall 	user experience, and whether the configurator can be used to make detailed selections for technically knowledgeable customers.
-#### 3.2.Overall User Experience of the Product Configurator
+#### 3.2. Overall User Experience of the Product Configurator
 > No one wants to use a product configurator that is difficult to interact with or hard to understand. Having a user-friendly configurator will highly influence the user's 	satisfaction level when using it. The user experience aspects have been broken down into the following criteria:
 > 1. The configurator responds quickly to user selections.
 > 2. General usability is good. It is clear what the user can or is supposed to do next.
@@ -38,22 +59,22 @@
 > 5. The configurator does not have dead-ends or getting, and it does not get into a conflict state where the user must restart.
 
 
-## 4.System Design and Architecture 
-#### 4.1.Architectural Design of Configurator Systems
+## 4. System Design and Architecture 
+#### 4.1. Architectural Design of Configurator Systems
 > * Modular Structure: A modular structure enables users to easily customize products or services. Modules allow for the seamless addition and removal of features.A computer configurator, for example, relies on modular components such as processor, memory, and storage to allow for user customization.
 > * Data Management: To ensure accurate information during the customization process, user preferences should be stored in reliable and up-to-date databases.Maintaining data consistency in a database requires structural integrity and relational connections.
 > * Performance optimization: The system should be tuned to provide a quick and seamless user experience.Efficient infrastructure, capable of handling large datasets and responding quickly, improves overall user feedback.
-#### 4.2.User Interface (UI) and User Experience (UX) Design Principles
+#### 4.2. User Interface (UI) and User Experience (UX) Design Principles
 > * User-Friendly Design: The design should be intuitive, allowing users to easily understand the system and efficiently access desired features.Using a friendly and understandable language increases user comfort and efficiency.
 > * Intuitive Navigation: Users should be able to easily navigate through the application or website, quickly reaching their intended features.The proper organization of menus, 	buttons, and navigation paths helps users achieve their objectives.
 > * Accessibility: The design should cater to various user groups so that everyone can use the system comfortably.Color contrasts, text sizes, and auditory feedback all contribute to an accessible experience.
-#### 4.3.Database Design and Data Management Strategies
+#### 4.3. Database Design and Data Management Strategies
 > Relational databases organize data by establishing relationships between tables, ensuring data consistency and integrity.It is critical to properly establish relationships between tables in order for the database to function properly.
 > * Indexing: Indexing is used to speed up database queries. It improves overall performance by speeding up searches on specific columns.Maintaining a balanced approach to the number of indexes, on the other hand, is critical to avoid slowing down database write operations.
 > * Backup and security precautions:Database backups on a regular basis prevent data loss and prepare the system for unforeseen disasters. A robust database system must include security measures such as authorization, encryption, and secure connections.
 
 
-## 5.Business Implications
+## 5. Business Implications
 #### 5.1. Configurator Systems in B2B and B2C Contexts
 > #### 1. B2B Configurator Systems
 > Definition and Purpose:Business-to-business configurator systems are customized instruments made to satisfy the particular needs of corporate clients. Businesses can use them to configure complicated products like software, industrial machinery, and large component orders. The main goal is to increase overall efficiency, decrease order error rates, and provide accurate quotes in order to streamline the sales process.
@@ -98,5 +119,6 @@
 > #### 6.2 Security, Privacy, and Ethical Considerations
 > Security, privacy, and ethical considerations are increasingly at the forefront as configurator systems handle more customer-specific data. Ensuring the integrity and confidentiality of this data, while also considering the ethical implications of data use, is critical. This involves not only the application of advanced cybersecurity measures 	but also a commitment to ethical standards and compliance with global data protection regulations.
 > #### 6.3 Scalability and Maintenance of Configurator Systems
-> As organizations strive to cater to expanding markets, the scalability of configurator systems becomes a crucial aspect. The system must handle growing numbers of users and 	increasingly complex product options. Moreover, maintenance strategies must evolve to address new updates efficiently, ensuring the configurator's long-term viability and 	performance.
+> As organizations strive to cater to expanding markets, the scalability of configurator systems becomes a crucial aspect. The system must handle growing numbers of users and increasingly complex product options. Moreover, maintenance strategies must evolve to address new updates efficiently, ensuring the configurator's long-term viability and performance.
+
 
