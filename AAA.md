@@ -1,1 +1,1 @@
-a
+This site was built using [GitHub Pages](https://ahmet201911060.wixstudio.io/configurator).
