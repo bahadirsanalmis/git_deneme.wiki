@@ -50,7 +50,7 @@ User interface (UI) | The component of a software application that the user can 
 ## 3.1 External Interface Requirements
 > * **Input Methods:** Keyboard inputs, mouse clicks
 > * **Compatibility:** Ensure compatibility across various devices, browsers, and operating systems to reach a wider audience.
-* > **Integration with Existing Systems:** The new configurator needs to seamlessly integrate with the existing eCON system, allowing for smooth data transfer and communication between systems.
+> * **Integration with Existing Systems:** The new configurator needs to seamlessly integrate with the existing eCON system, allowing for smooth data transfer and communication between systems.
 > * **Data Input and Validation:** Define the data format required from users when configuring their vehicles. Validate inputs to prevent errors and ensure accuracy.
 
 ### 3.1.1 User Interface
