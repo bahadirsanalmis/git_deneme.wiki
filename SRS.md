@@ -132,6 +132,8 @@ User interface (UI) | The component of a software application that the user can 
 > * **REQ-SCL-1**: The system must be scalable according to increasing user demands and data volume.
 > * **REQ-SCL-2**: The system must be able to maintain its performance in high traffic situations.
 ## 4.6 Compatibility Requirements 
+> * **REQ-COMP-1**:The configurator must be seamlessly integrated with Man's existing systems, especially the eCON system.
+> * **REQ-COMP-2**:The web browsers that the configurator should be compatible with (such as Chrome, Firefox, Safari, Edge) and their versions should be specified.
 ## 4.7 Maintainability Requirements
 > * **REQ-MAINT-1**: The system must be easily maintainable for adding new features or performing updates.
 > * **REQ-MAINT-2**: There should be an effective maintenance process in the system to eliminate possible errors and distribute updates.
