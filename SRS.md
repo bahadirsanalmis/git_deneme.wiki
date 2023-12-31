@@ -31,18 +31,18 @@ User interface (UI) | The component of a software application that the user can 
 > * **Superadmin**: A person from MAN to supervise,approve or reject additions, updates or deletions to database. They need to be careful for what they are approving and must be knowledgeable about production
 
 ## 2.4 General Constraints
-* The Configurator must be compatible with the existing MAN system infrastructure to facilitate seamless data flow and integration of updates.
-* Internet access is a prerequisite for using the Configurator, ensuring customers and admins have access anytime, anywhere.
-* The project budget and timeframe must be maintained within the initially defined limits for successful completion.
+> * The Configurator must be compatible with the existing MAN system infrastructure to facilitate seamless data flow and integration of updates.
+> * Internet access is a prerequisite for using the Configurator, ensuring customers and admins have access anytime, anywhere.
+> * The project budget and timeframe must be maintained within the initially defined limits for successful completion.
 
 ## 2.5 Assumptions and Dependencies
 ### 2.5.1 Assumptions
-* Users are assumed to possess basic computer skills. However, the Configurator aims to have a user-friendly and intuitive interface.
-* Necessary training and guidance resources for using the Configurator will be provided to ensure effective utilization by customers.
-* Customers are expected to regularly update the Configurator, ensuring critical information like accurate pricing and stock status is always current.
+> * Users are assumed to possess basic computer skills. However, the Configurator aims to have a user-friendly and intuitive interface.
+> * Necessary training and guidance resources for using the Configurator will be provided to ensure effective utilization by customers.
+> * Customers are expected to regularly update the Configurator, ensuring critical information like accurate pricing and stock status is always current.
 ### 2.5.2 Dependencies
-* Continuous internet access is fundamental for the Configurator to function smoothly.
-* The Configurator should be linked to the MAN system through regular and timely data integrations.
+> * Continuous internet access is fundamental for the Configurator to function smoothly.
+> * The Configurator should be linked to the MAN system through regular and timely data integrations.
 
 # 3.REQUIREMENTS SPECIFICATION 
 ## 3.1 External Interface Requirements
