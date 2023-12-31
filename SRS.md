@@ -118,3 +118,24 @@ User interface (UI) | The component of a software application that the user can 
 ![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/f3799efc-e51a-4935-abe9-9ec4ebf91017)
 
 # 4.Non-Functional Requirements
+## 4.1 Performance Requirements
+> * **REQ-PR-1**: The system must respond to user requests quickly and without delay.
+> * **REQ-PR-2**: Configurator must be able to support many users simultaneously.
+## 4.2  Security Requirements
+> * **REQ-SR-1**: User information must be stored and transmitted securely.
+> * **REQ-SR-2**: The system must be protected against unauthorized access
+## 4.3 Usability Requirements
+> * **REQ-UR-1**: Users must have access to user guides and help documentation to use the system correctly and effectively.
+## 4.4 Reliability and Availability Requirements.
+> * **REQ-RAR-1**: In case of a possible failure in the system, there must be backup and recovery processes to prevent data loss and ensure quick recovery.
+## 4.5 Scalability Requirements 
+> * **REQ-SCL-1**: The system must be scalable according to increasing user demands and data volume.
+> * **REQ-SCL-2**: The system must be able to maintain its performance in high traffic situations.
+## 4.6 Compatibility Requirements 
+## 4.7 Maintainability Requirements
+> * **REQ-MAINT-1**: The system must be easily maintainable for adding new features or performing updates.
+> * **REQ-MAINT-2**: There should be an effective maintenance process in the system to eliminate possible errors and distribute updates.
+## 4.8 Extensibility Requirements //MAN TARAFINDAN DOLDURULACAK
+> * **REQ-EXT-1**: The system should be easily extensible to adapt to future needs.
+> * **REQ-EXT-2**: Configurator must have a modular structure to add new configuration options or features.
+
