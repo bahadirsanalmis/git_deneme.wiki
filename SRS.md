@@ -24,12 +24,11 @@ User interface (UI) | The component of a software application that the user can 
 
 ## 2.3 User Characteristics
 ### 2.3.1 Users
-> #### Customers: 
-> End users actively utilizing the Configurator. This user profile includes individuals or corporate representatives aiming to personalize MAN vehicles according to their needs. The Configurator should not only offer a broad range of vehicle options but also transparently display the technical details and costs of the designed vehicle.
-> #### Admin: 
-> Employees at dealerships who will use the Configurator to guide customers and manage the order process. Admin must effectively use the Configurator to understand customer preferences and integrate incoming orders into the MAN system. This user profile plays a critical role in enhancing customer satisfaction and improving the order process.
-> #### Manager:
->  …..
+> * **Customers**: End users actively utilizing the Configurator. This user profile includes individuals or corporate representatives aiming to personalize MAN vehicles according to their needs. The Configurator should not only offer a broad range of vehicle options but also transparently display the technical details and costs of the designed vehicle.
+
+> * **Admin**: Employees at dealerships who will use the Configurator to guide customers and manage the order process. Admin must effectively use the Configurator to understand customer preferences and integrate incoming orders into the MAN system. This user profile plays a critical role in enhancing customer satisfaction and improving the order process.
+
+> * **Superadmin**: A person from MAN to supervise,approve or reject additions, updates or deletions to database. They need to be careful for what they are approving and must be knowledgeable about production
 
 ## 2.4 General Constraints
 * The Configurator must be compatible with the existing MAN system infrastructure to facilitate seamless data flow and integration of updates.
@@ -46,7 +45,6 @@ User interface (UI) | The component of a software application that the user can 
 * The Configurator should be linked to the MAN system through regular and timely data integrations.
 
 # 3.REQUIREMENTS SPECIFICATION 
-
 ## 3.1 External Interface Requirements
 > * **Input Methods:** Keyboard inputs, mouse clicks
 > * **Compatibility:** Ensure compatibility across various devices, browsers, and operating systems to reach a wider audience.
@@ -61,36 +59,62 @@ User interface (UI) | The component of a software application that the user can 
 > * **Customization Flow:** Guide users through a step-by-step process to configure their vehicle, displaying available options progressively.
 > * **Real-time Updates:** Provide immediate visual feedback when users make changes. Show how modifications affect the vehicle's appearance or specifications instantly.
 
-### 3.1.2 Hardware Interface  //MAN
-### 3.1.3 Software Interface  //MAN
-### 3.1.4 Communication Interface //MAN
+### 3.1.2 Hardware Interface  
+> * **Devices and Platforms**: Desktop Computers, Laptop
+> * **Input Devices**: Main input devices are keyboard and mouse. Touchscreen can also be used.
+> * **Integration with Hardware Systems**: If the configurator needs to integrate with hardware systems or devices (such as automotive industry-specific machinery or tools), define compatibility and interface protocols.
+### 3.1.3 Software Interface  
+> * **Integration with eCON System**: Define the protocols, APIs, or interfaces required to seamlessly integrate the configurator with the existing eCON system. This includes data exchange formats, communication methods, and security measures.
+> * **Database Connectivity**: Specify how the configurator interacts with the database to retrieve vehicle options, pricing, availability, and user data. Outline data storage, retrieval, and updating procedures.
+> * **Compatibility with Web Browsers and Platforms**: Detail the supported web browsers, versions, and operating systems required to access the configurator. Ensure cross-browser compatibility for a consistent user experience.
+> * **Backend Infrastructure**: Define the server-side requirements, such as the programming languages, frameworks, databases, and hosting environment needed to support the configurator's functionality.
+> * **APIs and Third-Party Services**: Specify any third-party APIs or services (e.g., payment gateways, shipping services) that the configurator needs to integrate with for order processing, payments, or other functionalities.
+> * **Data Exchange Formats**: Define the standard data formats (e.g., JSON, XML) for transmitting information between the configurator and other systems or devices, ensuring compatibility and smooth data interchange.
+### 3.1.4 Communication Interface 
+> * **Client-Server Communication**: Define the communication protocols between the client-side interface (where users interact with the configurator) and the server-side application handling data processing and storage.
+> * **APIs and Integration Points**: Specify APIs, endpoints, or interfaces used for communication between the configurator and external systems (e.g., eCON system, inventory databases, payment gateways).
+> * **Data Transmission Protocols**: Define the protocols used for data transmission between the user's device and the server (e.g., HTTP/HTTPS protocols for web-based communication).
+> * **Real-time Updates**: Outline the mechanisms for real-time updates and notifications to users when changes are made, ensuring a seamless and responsive user experience.
+
 
 ## 3.2 Functional Requirements 
 ### 3.2.1 Admin Management:
-> * **REQ-ADM-1:** An admin account management where admins can log into the system.
-> * **REQ-ADM-2:** Admins should be able to enter data into the system.   
-> * **REQ-ADM-3:** Admins should be able to delete a specific category or sub-options of the category.   
-> * **REQ-ADM-4:** High-level admins must have the authority to approve the action taken.
+> * **REQ-ADM-1**: An admin account management where admins can log into the system.
+> * **REQ-ADM-2**: Admins should be able to add,update or delete  data into the system.   
+> * **REQ-ADM-3**: Super admins must have the authority to approve the action taken.
+> * **REQ-ADM-4**:Super admin red.
 ### 3.2.2 Customize Management:
-> * **REQ-CM-1:** Users should be able to select gattung options for the region they choose from the eCON system.
-> * **REQ-CM-2:** Users should be able to view the features they select on the screen.
+> * **REQ-CM-1**: Users should be able to select gattung options for the region they choose from the eCON system.
+> * **REQ-CM-2**: Users should be able to view the features they select on the screen.
 ### 3.2.3 Delete Custom Option:
-> * **REQ-DCO-1:**
+> * **REQ-DCO-1**: The system shall provide functionality for the Admin to delete a custom option selected by the user.
 ### 3.2.4 Add Custom Option:
-> * **REQ-ADO-1:**
+> * **REQ-ADO-1**: The system shall provide functionality for the Admin to add a new custom option to the system.
 ### 3.2.5 Role Management:
-> * **REQ-RM-1:** The system shall provide functionality for the Admin to manage user roles within the system. This includes creating new roles, modifying existing roles, and deleting roles if necessary.
-> * **REQ-RM-2:** The Admin should be able to assign specific permissions and access levels to each user role, determining the functionalities and features available to users in different roles.
+> * **REQ-RM-1**: The system shall provide functionality for the Superadmin to manage user roles within the system. This includes creating new roles, modifying existing roles, and deleting roles if necessary.
+> * **REQ-RM-2**: The Superadmin should be able to assign specific permissions and access levels to each user role, determining the functionalities and features available to users in different roles.
+
 
 ### 3.3.1 Use Case Diagrams
 ![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/0aec839e-2027-413a-bd8f-b4ec314ac9f0)
 ### 3.3.2 Use Case
 #### 3.3.2.1 Select Custom Part
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/468c1333-ba83-4640-a64d-f4e07722affc)
 #### 3.3.2.2 Export Choice
-#### 3.3.2.3 Add New Custom Part
-#### 3.3.2.4 Delete Custom Part
-#### 3.3.2.5 Check User Role 
-#### 3.3.2.6 View Selection
-#### 3.3.2.7 Update Custom Part
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/8991233c-a43f-4e9d-a57f-b708258fac24)
+#### 3.3.2.3 View Selection
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/ba6cbad2-4e7d-46ce-b76c-b40dc1805b00)
+#### 3.3.2.4 Add New Custom Part
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/06a18894-99fd-43d2-b3a0-27c4404fa940)
+#### 3.3.2.5 Update Custom Part
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/96a3e5ce-aeff-424a-b49f-e66ca0409276)
+#### 3.3.2.6 Delete Custom Part
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/44f8cd2d-b24f-4edf-8a57-909197143039)
+#### 3.3.2.7 Send For Approval 
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/a7a069b1-5e70-467f-a958-4d90f2da2748)
+#### 3.3.2.8 Check User Role 
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/d065ea6a-bf77-4cd0-ac8a-a0ce46b38d85)
+#### 3.3.2.9 Approve Change to Database
+![image](https://github.com/bahadirsanalmis/git_deneme/assets/138588642/f3799efc-e51a-4935-abe9-9ec4ebf91017)
 
 # 4.Non-Functional Requirements
