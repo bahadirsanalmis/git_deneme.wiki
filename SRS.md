@@ -135,7 +135,7 @@ User interface (UI) | The component of a software application that the user can 
 ## 4.7 Maintainability Requirements
 > * **REQ-MAINT-1**: The system must be easily maintainable for adding new features or performing updates.
 > * **REQ-MAINT-2**: There should be an effective maintenance process in the system to eliminate possible errors and distribute updates.
-## 4.8 Extensibility Requirements //MAN TARAFINDAN DOLDURULACAK
+## 4.8 Extensibility Requirements 
 > * **REQ-EXT-1**: The system should be easily extensible to adapt to future needs.
 > * **REQ-EXT-2**: Configurator must have a modular structure to add new configuration options or features.
 
