@@ -1,4 +1,48 @@
 ## CONTENTS
+> 1. Introduction
+>      * 1.2. Scope
+>      * 1.3. Glossary
+> 2. General Description
+>     * 2.1 Product Perspective
+>     * 2.2 User Characteristics
+>         * 2.2.1 Users
+>     * 2.3 General Constraints
+>     * 2.4 Assumptions and Dependencies
+>         * 2.4.1 Assumptions
+>         * 2.4.2 Dependencies
+> 3. Requirements Specification
+>     * 3.1 External Interface Requirements
+>         * 3.1.1 User Interface
+>         * 3.1.2 Hardware Interface
+>         * 3.1.3 Software Interface
+>         * 3.1.4 Communication Interface
+>     * 3.2 Functional Requirements
+>         * 3.2.1 Admin Management
+>         * 3.2.2 Customize Management
+>         * 3.2.3 Delete Custom Option
+>         * 3.2.4 Add Custom Option
+>         * 3.2.5 Role Management
+>     * 3.3 Use Case Diagrams
+>         * 3.3.2 Use Case
+>         * 3.3.2.1 Select Custom Part 
+>         * 3.3.2.2 Export Choice
+>         * 3.3.2.3 View Selection
+>         * 3.3.2.4 Add New Custom Part
+>         * 3.3.2.5 Update Custom Part
+>         * 3.3.2.6 Delete Custom Part
+>         * 3.3.2.7 Send For Approval 
+>         * 3.3.2.8 Check User Role 
+>         * 3.3.2.9 Approve Change to Database
+> 4. Non-Functional Requirements
+>    * 4.1 Performance Requirements
+>    * 4.2  Security Requirements
+>    * 4.3 Usability Requirements
+>    * 4.4 Reliability and Availability Requirements
+>    * 4.5 Scalability Requirements 
+>    * 4.6 Compatibility Requirements
+>    * 4.7 Maintainability Requirements
+>    * 4.8 Extensibility Requirements
+
 ------------------
 # 1 Introduction
 > This Software Requirements Specification (SRS) document provides a detailed framework for the "Interactive Vehicle Configurator for MAN" project. It covers essential aspects of the configurator's functionality, the technology behind its development, and the specific usage restrictions within the SRS context.
